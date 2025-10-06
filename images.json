@@ -1,0 +1,464 @@
+{
+  "images": [
+    {
+      "id": "img_01JZCGGEZMWMH7KCJBBPRG25SE",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-05.jpg",
+      "metadata": null,
+      "rank": 0,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMFT0TCT7ZBKQV98V9",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-05.jpg",
+      "metadata": null,
+      "rank": 1,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMQZMZ7XJ9TP8EWWEC",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-08.jpg",
+      "metadata": null,
+      "rank": 2,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMC0P895VQKRFX69BE",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-amora-05.jpg",
+      "metadata": null,
+      "rank": 3,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMH3XKBFF0WYJBRQJB",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-azul-04.jpg",
+      "metadata": null,
+      "rank": 4,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZM04HR4MGBW98NWFVJ",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-rosa-04.jpg",
+      "metadata": null,
+      "rank": 5,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMFF8PRYRZ8Y1SBN3V",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-03.jpg",
+      "metadata": null,
+      "rank": 6,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMFN68NMFJYXX0NPPT",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-05.jpg",
+      "metadata": null,
+      "rank": 7,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMZW6VF5QJG88TB6HT",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-03.jpg",
+      "metadata": null,
+      "rank": 8,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMWDH5KHQ7SQ3XS0Z7",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-04.jpg",
+      "metadata": null,
+      "rank": 9,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMSY3MBMBADN1EDNW1",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-07.jpg",
+      "metadata": null,
+      "rank": 10,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMJCXB9AXC3PX5DDTV",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-09.jpg",
+      "metadata": null,
+      "rank": 11,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMXBXH76H68Q6TK01Q",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-azul-01.jpg",
+      "metadata": null,
+      "rank": 12,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMZ7HYXDVQEWFQAFPK",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-azul-03.jpg",
+      "metadata": null,
+      "rank": 13,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMBDVNNYXT1Y27WC25",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-azul-05.jpg",
+      "metadata": null,
+      "rank": 14,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZM5AP3RFWVZJ3FQJZW",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-azul-07.jpg",
+      "metadata": null,
+      "rank": 15,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZMD8QMFYNRVFX0Z3BD",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-rosa-03.jpg",
+      "metadata": null,
+      "rank": 16,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN2RANMYKM09A8CD1W",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-rosa-02.jpg",
+      "metadata": null,
+      "rank": 17,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN7Y6GCZ40CM6T2TCA",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-rosa-01.jpg",
+      "metadata": null,
+      "rank": 18,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN3TN69E6AHA61P8YQ",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-rosa-05.jpg",
+      "metadata": null,
+      "rank": 19,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN70JWVCC61QE78TKP",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-06.jpg",
+      "metadata": null,
+      "rank": 20,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNWFQRD71TTB8862J4",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-01.jpg",
+      "metadata": null,
+      "rank": 21,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN4JTSB0460SD4AG1G",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lias-verde.jpg",
+      "metadata": null,
+      "rank": 22,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN5GB0KBH18XPNFAFS",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-02.jpg",
+      "metadata": null,
+      "rank": 23,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNE1YG6028YAZZGY56",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-05.jpg",
+      "metadata": null,
+      "rank": 24,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNM4PDJJ3M2JT5BN3K",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-08.jpg",
+      "metadata": null,
+      "rank": 25,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNBH1G88Y92SCEJF83",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-amora-01.jpg",
+      "metadata": null,
+      "rank": 26,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNGRQH77D6WNJPZQ32",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-amora-04.jpg",
+      "metadata": null,
+      "rank": 27,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNBDWWDJCNF1TVV8G1",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-amora-03.jpg",
+      "metadata": null,
+      "rank": 28,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNEAXRPT73HNY08HWR",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-amora-02.jpg",
+      "metadata": null,
+      "rank": 29,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN5C8GNSEC1PFKMY7V",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-01.jpg",
+      "metadata": null,
+      "rank": 30,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNPX5GEBDK2SECZ9YA",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-04.jpg",
+      "metadata": null,
+      "rank": 31,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNTVVAJ7F99C8V7CPD",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-02.jpg",
+      "metadata": null,
+      "rank": 32,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN8ESJFHMS2CQAN20X",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-07.jpg",
+      "metadata": null,
+      "rank": 33,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN8FJ93KFA7H9FP3R1",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-06.jpg",
+      "metadata": null,
+      "rank": 34,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNA9P5C0BR3TEET0D0",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-07.jpg",
+      "metadata": null,
+      "rank": 35,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNWKBRP7SZNT1KP4GQ",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-03.jpg",
+      "metadata": null,
+      "rank": 36,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNBJHHPD7ZE1PF20BS",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-06.jpg",
+      "metadata": null,
+      "rank": 37,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN44PGQZEH38KVM4JK",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-01.jpg",
+      "metadata": null,
+      "rank": 38,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN13ZHG7VFF9T510FA",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-02.jpg",
+      "metadata": null,
+      "rank": 39,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNPE99CMNDN61ZVTNV",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-turquesa-08.jpg",
+      "metadata": null,
+      "rank": 40,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZN58GEMMCJ0NFGG5ZD",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/short-shine-yogateria-amora-02.jpg",
+      "metadata": null,
+      "rank": 41,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNPG04JJB6XJCEPY2V",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-verde-07.jpg",
+      "metadata": null,
+      "rank": 42,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNTPM2PCZC3T4ZXV4E",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-02.jpg",
+      "metadata": null,
+      "rank": 43,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNHT6K79JQBSQGEKEB",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-prata-01.jpg",
+      "metadata": null,
+      "rank": 44,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    },
+    {
+      "id": "img_01JZCGGEZNXE1ZKCN6GBF0JHD2",
+      "url": "https://medusa-yogateria-staging.s3.sa-east-1.amazonaws.com/top-moment-shine-yogateria-lilas-03.jpg",
+      "metadata": null,
+      "rank": 45,
+      "product_id": "prod_01JZCGGD6DP7N1KKP41ZTR0E87",
+      "created_at": "2025-07-05T05:21:22.755Z",
+      "updated_at": "2025-07-05T05:21:22.755Z",
+      "deleted_at": null
+    }
+  ]
+}
